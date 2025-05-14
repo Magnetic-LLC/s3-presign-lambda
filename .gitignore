@@ -1,8 +1,6 @@
-# If you prefer the allow list template instead of the deny list, see community template:
-# https://github.com/github/gitignore/blob/main/community/Golang/Go.AllowList.gitignore
-#
-# Binaries for programs and plugins
-*.exe
+# Compiled executables
+s3-presign-lambda
+bootstrap
 *.exe~
 *.dll
 *.so
@@ -14,8 +12,43 @@
 # Output of the go coverage tool, specifically when used with LiteIDE
 *.out
 
-# Dependency directories (remove the comment below to include it)
+# Archives
+*.zip
+*.tar
+*.gz
+
+# Dependency directory (if you don't commit vendor)
 # vendor/
 
 # Go workspace file
 go.work
+
+# Local environment configuration
+.env
+*.local
+
+# IDE / Editor specific
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Test & coverage output
+coverage.out
+coverage.html
+*.prof
+
+# Log files
+*.log
+
+# Go build cache (though usually outside project dir)
+# If you have a local build cache dir in project:
+# .build-cache/
+s3-presign-lambda-dev
+s3-presign-lambda-prod
